@@ -1,0 +1,18 @@
+services:
+  app:
+    build:
+      context: .
+    working_dir: /work
+    volumes:
+      - ./:/work
+
+  test:
+    image: maven:3.9.9-eclipse-temurin-17
+    working_dir: /tmp/project
+    volumes:
+      - ./:/workspace:ro
+      - maven-cache:/root/.m2
+    command: sh -lc "rm -rf /tmp/project && cp -a /workspace/. /tmp/project && cd /tmp/project && mvn -q test"
+
+volumes:
+  maven-cache:

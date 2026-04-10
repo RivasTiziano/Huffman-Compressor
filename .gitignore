@@ -1,0 +1,19 @@
+target/
+bin/
+
+*.huf
+test.x
+
+test_crear_lista.txt
+test_escribir_encabezado.txt
+test_escribir_encabezado.txt.huf
+test_frase
+test_frase - copia
+test_frase - copia.huf
+test_frase.huf
+test_frase_huffman.txt
+
+.idea/
+.settings/
+.classpath
+.project
